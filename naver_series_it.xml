@@ -5,13 +5,111 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:14 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:00:00 +0900</lastBuildDate>
     <item>
-      <title>[연합뉴스] KISA, '불법스팸 방지' 정보통신망법 안내 개정본 발간 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016471240?type=series&amp;cid=2003093</link>
+      <title>[경향신문] ‘논리 끝판왕’ 변호사라도…챗GPT에 당했다[AI 시대, 한국 사회를 다시 설계하자] (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003486067?type=series&amp;cid=2002206</link>
+      <description>언론사: 경향신문 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003486067?type=series&amp;cid=2002206</guid>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[헤럴드경제] “다들 모르고 넣는다” 주유소 경유 속 ‘수상한 기름’…섬뜩한 정체, 서울 66배 숲을 잿더미로 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/016/0002730585?type=series&amp;cid=2000342</link>
+      <description>언론사: 헤럴드경제 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/016/0002730585?type=series&amp;cid=2000342</guid>
+      <pubDate>Mon, 30 Nov 2026 19:41:07 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] 국립어린이과학관, '춤추는 과학관' 참가자 모집 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016472285?type=series&amp;cid=2003167</link>
       <description>언론사: 연합뉴스 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016471240?type=series&amp;cid=2003093</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:14 +0900</pubDate>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016472285?type=series&amp;cid=2003167</guid>
+      <pubDate>Mon, 30 Nov 2026 17:38:36 +0900</pubDate>
+    </item>
+    <item>
+      <title>[서울신문] 쌀알 크기 뇌로 친구 얼굴 기억하는 쌍살벌의 비밀, 알고 보니… (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/081/0003704617?type=series&amp;cid=1089231</link>
+      <description>언론사: 서울신문 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/081/0003704617?type=series&amp;cid=1089231</guid>
+      <pubDate>Mon, 30 Nov 2026 17:32:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ZDNet Korea] AI에 달라진 美 로펌 투자 공식…사모펀드 거래도 '속도 조절' (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002447538?type=series&amp;cid=2002669</link>
+      <description>언론사: ZDNet Korea / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002447538?type=series&amp;cid=2002669</guid>
+      <pubDate>Mon, 30 Nov 2026 17:22:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] AI 투자 불확실성에도…SK하이닉스, HBM 앞세워 성장세 잇는다 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002250402?type=series&amp;cid=2000113</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002250402?type=series&amp;cid=2000113</guid>
+      <pubDate>Mon, 30 Nov 2026 17:22:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] AI 인프라 호황 속 원가 부담…스마트폰·PC 제조사, 수익성 방어 고심 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002250401?type=series&amp;cid=2003053</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002250401?type=series&amp;cid=2003053</guid>
+      <pubDate>Mon, 30 Nov 2026 17:22:10 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ZDNet Korea] 달 먼지와 폐지로 만든 에어로겔…달 기지 단열재로 쓰인다 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002447510?type=series&amp;cid=1088063</link>
+      <description>언론사: ZDNet Korea / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002447510?type=series&amp;cid=1088063</guid>
+      <pubDate>Mon, 30 Nov 2026 16:12:16 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털타임스] 급증하는 웹툰 기반 게임… 현실은 냉정하다 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/029/0003061933?type=series&amp;cid=2003254</link>
+      <description>언론사: 디지털타임스 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/029/0003061933?type=series&amp;cid=2003254</guid>
+      <pubDate>Mon, 30 Nov 2026 16:09:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] 동아쏘시오그룹, 창립 94주년 기념식 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016471982?type=series&amp;cid=2003091</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016471982?type=series&amp;cid=2003091</guid>
+      <pubDate>Mon, 30 Nov 2026 15:54:13 +0900</pubDate>
+    </item>
+    <item>
+      <title>[머니투데이] 아이폰 듀오 펼치니 &quot;탁!&quot; 액정 주르륵...생방송에 잡혔다 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/008/0005448398?type=series&amp;cid=2001161</link>
+      <description>언론사: 머니투데이 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/008/0005448398?type=series&amp;cid=2001161</guid>
+      <pubDate>Mon, 30 Nov 2026 15:27:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] KISDI, AI 이용자 보호 논의…&quot;공동규제 방식 제안&quot; (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016471725?type=series&amp;cid=2003093</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016471725?type=series&amp;cid=2003093</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:01 +0900</pubDate>
+    </item>
+    <item>
+      <title>[서울신문] 달에서 산소 생산하는 신기술…알고보니 ‘반도체 제조기술’ (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/081/0003704504?type=series&amp;cid=1017779</link>
+      <description>언론사: 서울신문 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/081/0003704504?type=series&amp;cid=1017779</guid>
+      <pubDate>Mon, 30 Nov 2026 14:56:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>[한국경제] &quot;실패 딛고 3개월 만에 날았다&quot;…주가 29.98% 급등한 종목 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/015/0005359908?type=series&amp;cid=2003909</link>
+      <description>언론사: 한국경제 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005359908?type=series&amp;cid=2003909</guid>
+      <pubDate>Mon, 30 Nov 2026 14:42:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] 삼성바이오에피스·셀트리온은 왜 중국서 신약 기술을 찾을까 (2026.11.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002250351?type=series&amp;cid=1089780</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.11.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002250351?type=series&amp;cid=1089780</guid>
+      <pubDate>Mon, 30 Nov 2026 14:30:11 +0900</pubDate>
     </item>
     <item>
       <title>[아시아경제] AI가 미지 물질 원자구조 찾아낸다…화학 자율실험실 난제 해결 (2026.11.30.)</title>
@@ -28,109 +126,11 @@
       <pubDate>Mon, 30 Nov 2026 11:46:15 +0900</pubDate>
     </item>
     <item>
-      <title>[ZDNet Korea] AI 거품 우려…신흥국 채권에 돈 몰린다 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002447469?type=series&amp;cid=2002669</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002447469?type=series&amp;cid=2002669</guid>
-      <pubDate>Mon, 30 Nov 2026 11:24:16 +0900</pubDate>
-    </item>
-    <item>
-      <title>[경향신문] AI 음원이 음악방송 1위까지···김재중 “휴머노이드에 노벨상 줘야 하나” (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003485867?type=series&amp;cid=2002206</link>
-      <description>언론사: 경향신문 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003485867?type=series&amp;cid=2002206</guid>
-      <pubDate>Mon, 30 Nov 2026 11:09:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[연합뉴스] 웹젠, 청소년 ICT 발명대회 '제5회 챌린지 프로젝트' (2026.11.30.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/001/0016470807?type=series&amp;cid=2003092</link>
       <description>언론사: 연합뉴스 / 등록일: 2026.11.30.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016470807?type=series&amp;cid=2003092</guid>
       <pubDate>Mon, 30 Nov 2026 10:51:20 +0900</pubDate>
-    </item>
-    <item>
-      <title>[파이낸셜뉴스] 비트코인, 매도 압력 완화 가능성…6만달러선 두고 등락 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005611524?type=series&amp;cid=1087797</link>
-      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005611524?type=series&amp;cid=1087797</guid>
-      <pubDate>Mon, 30 Nov 2026 10:36:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] [주간 클라우드 동향/11월⑤] AI 홍보물부터 가상PC까지…공공 업무환경 넓히는 클라우드 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002250302?type=series&amp;cid=1087324</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002250302?type=series&amp;cid=1087324</guid>
-      <pubDate>Mon, 30 Nov 2026 10:33:06 +0900</pubDate>
-    </item>
-    <item>
-      <title>[국제신문] 면도기가 아니라고?…민감부위 제모 '트리머가 딱이네' (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/658/0000162614?type=series&amp;cid=2001332</link>
-      <description>언론사: 국제신문 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/658/0000162614?type=series&amp;cid=2001332</guid>
-      <pubDate>Mon, 30 Nov 2026 10:27:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[뉴스1] 손실 상태 비트코인 1110만 개…&quot;바닥 근접 전망&quot; (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/421/0009316974?type=series&amp;cid=2000729</link>
-      <description>언론사: 뉴스1 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/421/0009316974?type=series&amp;cid=2000729</guid>
-      <pubDate>Mon, 30 Nov 2026 10:14:51 +0900</pubDate>
-    </item>
-    <item>
-      <title>[한국경제] 요즘 블로그 어딘가 이상하더니…현실이 된 '섬뜩한 이론' (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/015/0005359774?type=series&amp;cid=2003917</link>
-      <description>언론사: 한국경제 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005359774?type=series&amp;cid=2003917</guid>
-      <pubDate>Mon, 30 Nov 2026 10:08:14 +0900</pubDate>
-    </item>
-    <item>
-      <title>[머니투데이] AI 음악 음방 1위에 김재중 반발…&quot;진짜 1위는 무대 위 가수들&quot; (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/008/0005448114?type=series&amp;cid=2001161</link>
-      <description>언론사: 머니투데이 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/008/0005448114?type=series&amp;cid=2001161</guid>
-      <pubDate>Mon, 30 Nov 2026 09:49:29 +0900</pubDate>
-    </item>
-    <item>
-      <title>[서울경제] 엔젤로보틱스, 로봇 물리지능 플랫폼 출시 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/011/0004687508?type=series&amp;cid=2003691</link>
-      <description>언론사: 서울경제 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/011/0004687508?type=series&amp;cid=2003691</guid>
-      <pubDate>Mon, 30 Nov 2026 09:46:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>[아이뉴스24] 한국형 준궤도 로켓 '세빛(SEBIT)'…우주로 날아올랐다 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/031/0001079422?type=series&amp;cid=2002567</link>
-      <description>언론사: 아이뉴스24 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/031/0001079422?type=series&amp;cid=2002567</guid>
-      <pubDate>Mon, 30 Nov 2026 09:14:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] &quot;사진 찍은 뒤 촬영각 바꾼다&quot;…삼성, 새 AI 개발하나 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006417261?type=series&amp;cid=2002833</link>
-      <description>언론사: 이데일리 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006417261?type=series&amp;cid=2002833</guid>
-      <pubDate>Mon, 30 Nov 2026 07:02:17 +0900</pubDate>
-    </item>
-    <item>
-      <title>[조선비즈] 게임 개발 중단하고 조직 슬림화 박차… 넥슨 쇠더룬드·엔씨 박병무, 성과주의 경영에 기대·우려 교차 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001208059?type=series&amp;cid=1087841</link>
-      <description>언론사: 조선비즈 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001208059?type=series&amp;cid=1087841</guid>
-      <pubDate>Mon, 30 Nov 2026 06:01:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>[조선비즈] 프레온 줄였는데 왜 오존 구멍은 커졌나 (2026.11.30.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001208052?type=series&amp;cid=1089255</link>
-      <description>언론사: 조선비즈 / 등록일: 2026.11.30.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001208052?type=series&amp;cid=1089255</guid>
-      <pubDate>Mon, 30 Nov 2026 05:01:11 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] SK하이닉스·엔비디아 미래는? (2026.11.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002447397?type=series&amp;cid=2000541</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.11.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002447397?type=series&amp;cid=2000541</guid>
-      <pubDate>Sun, 29 Nov 2026 17:30:15 +0900</pubDate>
     </item>
   </channel>
 </rss>
