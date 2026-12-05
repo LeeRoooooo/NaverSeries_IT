@@ -5,7 +5,14 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:14 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:22:14 +0900</lastBuildDate>
+    <item>
+      <title>[농민신문] 건강검진때 늘 찍는 ‘흉부 X선’…뜻밖에 ‘10년내 OO위험’ 예측 가능 (2026.12.05.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/662/0000110038?type=series&amp;cid=2003615</link>
+      <description>언론사: 농민신문 / 등록일: 2026.12.05.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/662/0000110038?type=series&amp;cid=2003615</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:14 +0900</pubDate>
+    </item>
     <item>
       <title>[이코노미스트] 데이터 용량 대신 ‘잘 터지는 자리’ 산다…5G 요금제 어떻게 바뀔까 (2026.12.05.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/243/0000106747?type=series&amp;cid=2003768</link>
@@ -21,7 +28,7 @@
       <pubDate>Sat, 05 Dec 2026 10:00:03 +0900</pubDate>
     </item>
     <item>
-      <title>[이데일리] 헤드폰 끼고 전화했는데…직접 통화보다 선명하네 (2026.12.05.)</title>
+      <title>[이데일리] 헤드폰 끼고 전화했는데…오히려 더 잘 들린다고? (2026.12.05.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/018/0006420640?type=series&amp;cid=2002286</link>
       <description>언론사: 이데일리 / 등록일: 2026.12.05.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006420640?type=series&amp;cid=2002286</guid>
@@ -124,13 +131,6 @@
       <description>언론사: 조선비즈 / 등록일: 2026.12.04.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001209541?type=series&amp;cid=1087841</guid>
       <pubDate>Fri, 04 Dec 2026 18:00:16 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] ‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재” (2026.12.04.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002251078?type=series&amp;cid=2000113</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.04.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002251078?type=series&amp;cid=2000113</guid>
-      <pubDate>Fri, 04 Dec 2026 17:01:07 +0900</pubDate>
     </item>
   </channel>
 </rss>
