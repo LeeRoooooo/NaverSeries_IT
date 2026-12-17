@@ -5,7 +5,28 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:09 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:01:47 +0900</lastBuildDate>
+    <item>
+      <title>[조선비즈] 물 한 모금에 갈증이 싹, 170년 미스터리 해결 (2026.12.18.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001212471?type=series&amp;cid=2002701</link>
+      <description>언론사: 조선비즈 / 등록일: 2026.12.18.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001212471?type=series&amp;cid=2002701</guid>
+      <pubDate>Fri, 18 Dec 2026 06:01:47 +0900</pubDate>
+    </item>
+    <item>
+      <title>[조선비즈] 대용량·균일가·재고 할인… 불황에 몸집 키우는 ‘가성비 유통’ (2026.12.18.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001212461?type=series&amp;cid=1087841</link>
+      <description>언론사: 조선비즈 / 등록일: 2026.12.18.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001212461?type=series&amp;cid=1087841</guid>
+      <pubDate>Fri, 18 Dec 2026 06:01:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>[서울경제] 메카닉 탄 디바…넥슨 메이플스토리, 오버워치와 컬래버 (2026.12.18.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/011/0004694112?type=series&amp;cid=2002834</link>
+      <description>언론사: 서울경제 / 등록일: 2026.12.18.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/011/0004694112?type=series&amp;cid=2002834</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:16 +0900</pubDate>
+    </item>
     <item>
       <title>[아이뉴스24] 갈증→물 몇 모금→갈증 곧바로 해소…이렇게 빠른 이유는? (2026.12.18.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/031/0001085118?type=series&amp;cid=1087778</link>
@@ -110,27 +131,6 @@
       <description>언론사: 연합뉴스 / 등록일: 2026.12.17.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016505811?type=series&amp;cid=2003167</guid>
       <pubDate>Thu, 17 Dec 2026 15:31:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 심장처럼 맥박 뛰는 빙하…위성에 포착된 놀라운 장면 (2026.12.17.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002450017?type=series&amp;cid=2002926</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.17.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450017?type=series&amp;cid=2002926</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:08 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 드롭박스가 챗GPT부터 클로드까지 품는 이유 (2026.12.17.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002449992?type=series&amp;cid=2002921</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.17.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002449992?type=series&amp;cid=2002921</guid>
-      <pubDate>Thu, 17 Dec 2026 11:42:19 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 크래프톤 '서브노티카2' 타르 트렉, 다시 바다로 뛰어들 이유 (2026.12.17.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002449991?type=series&amp;cid=2002449</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.17.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002449991?type=series&amp;cid=2002449</guid>
-      <pubDate>Thu, 17 Dec 2026 11:42:14 +0900</pubDate>
     </item>
   </channel>
 </rss>
