@@ -5,7 +5,21 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:02:15 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:05:11 +0900</lastBuildDate>
+    <item>
+      <title>[미디어오늘] 뉴욕시는 왜 그래픽 대신 손그림을 택했나 (2026.12.19.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/006/0000139339?type=series&amp;cid=2003374</link>
+      <description>언론사: 미디어오늘 / 등록일: 2026.12.19.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/006/0000139339?type=series&amp;cid=2003374</guid>
+      <pubDate>Sat, 19 Dec 2026 17:05:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>[경향신문] 양경수 민주노총 위원장 당선자 “AI와 노동을 지우려는 자들과 싸워야 할 때” (2026.12.19.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003489991?type=series&amp;cid=2002206</link>
+      <description>언론사: 경향신문 / 등록일: 2026.12.19.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003489991?type=series&amp;cid=2002206</guid>
+      <pubDate>Sat, 19 Dec 2026 17:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>[이데일리] 무선도 노캔도 없는데…자꾸 손이 가는 '옛날 헤드폰' (2026.12.19.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/018/0006427980?type=series&amp;cid=2002286</link>
@@ -112,25 +126,11 @@
       <pubDate>Fri, 18 Dec 2026 16:54:15 +0900</pubDate>
     </item>
     <item>
-      <title>[경향신문] ‘모두의 AI’ 하루 203만명 찾았다…실사용자는 10명 중 3명꼴 (2026.12.18.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003489901?type=series&amp;cid=2002206</link>
-      <description>언론사: 경향신문 / 등록일: 2026.12.18.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003489901?type=series&amp;cid=2002206</guid>
-      <pubDate>Fri, 18 Dec 2026 16:25:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[한국경제] [단독] 네이버 버드, ‘AI 진짜 리뷰’ 도입한다…피클과 차별화 (2026.12.18.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/015/0005367386?type=series&amp;cid=2003909</link>
       <description>언론사: 한국경제 / 등록일: 2026.12.18.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005367386?type=series&amp;cid=2003909</guid>
       <pubDate>Fri, 18 Dec 2026 16:01:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 보급형 전기차 노리는 K-배터리…미드니켈·LMR 투트랙 (2026.12.18.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002252643?type=series&amp;cid=1089789</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.18.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002252643?type=series&amp;cid=1089789</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:11 +0900</pubDate>
     </item>
   </channel>
 </rss>
