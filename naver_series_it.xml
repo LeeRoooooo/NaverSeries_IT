@@ -5,13 +5,27 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:09:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:23:00 +0900</lastBuildDate>
     <item>
-      <title>[경향신문] 중국 주도 세계인공지능협력기구 사무총장 임명하고 운영 시작···‘두 개의 AI 질서’ 경쟁 본격화 (2026.12.20.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490071?type=series&amp;cid=2002206</link>
+      <title>[경향신문] 거친 바닥 기어서라도…당신을 구하러 갑니다 (2026.12.20.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490138?type=series&amp;cid=2002206</link>
       <description>언론사: 경향신문 / 등록일: 2026.12.20.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003490071?type=series&amp;cid=2002206</guid>
-      <pubDate>Sun, 20 Dec 2026 15:09:00 +0900</pubDate>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003490138?type=series&amp;cid=2002206</guid>
+      <pubDate>Sun, 20 Dec 2026 21:23:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털타임스] AI에이전트 각축장 된 韓… ‘모두아이’ 잘 클까 (2026.12.20.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/029/0003065411?type=series&amp;cid=2001560</link>
+      <description>언론사: 디지털타임스 / 등록일: 2026.12.20.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/029/0003065411?type=series&amp;cid=2001560</guid>
+      <pubDate>Sun, 20 Dec 2026 17:06:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] [DD 주간브리핑] 인터엑스·제논 코스닥 연쇄 입성… 대통령 직속 3대 위원회, 반도체·AI 정책 제언 모색 (2026.12.20.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002252741?type=series&amp;cid=1088461</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.20.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002252741?type=series&amp;cid=1088461</guid>
+      <pubDate>Sun, 20 Dec 2026 17:01:10 +0900</pubDate>
     </item>
     <item>
       <title>[비즈워치] 빨강·초록·파랑만으론 부족?…LG가 더한 '청록 빛' 정체는 (2026.12.20.)</title>
@@ -117,20 +131,6 @@
       <description>언론사: 주간경향 / 등록일: 2026.12.20.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/033/0000054185?type=series&amp;cid=2002178</guid>
       <pubDate>Sun, 20 Dec 2026 06:01:05 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] AI가 짠 코드 오류는 어떻게 잡나…'풀 리퀘스트'의 진화 (2026.12.20.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016509309?type=series&amp;cid=2003345</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.20.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016509309?type=series&amp;cid=2003345</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:03 +0900</pubDate>
-    </item>
-    <item>
-      <title>[미디어오늘] 뉴욕시는 왜 그래픽 대신 손그림을 택했나 (2026.12.19.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/006/0000139339?type=series&amp;cid=2003374</link>
-      <description>언론사: 미디어오늘 / 등록일: 2026.12.19.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/006/0000139339?type=series&amp;cid=2003374</guid>
-      <pubDate>Sat, 19 Dec 2026 17:05:11 +0900</pubDate>
     </item>
   </channel>
 </rss>
