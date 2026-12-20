@@ -5,7 +5,21 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:23:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:54:19 +0900</lastBuildDate>
+    <item>
+      <title>[농민신문] “소리는 들리는데 무슨 말인지”…보청기 효과 높이는 ‘이 훈련’ (2026.12.21.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/662/0000111068?type=series&amp;cid=2003615</link>
+      <description>언론사: 농민신문 / 등록일: 2026.12.21.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/662/0000111068?type=series&amp;cid=2003615</guid>
+      <pubDate>Mon, 21 Dec 2026 03:54:19 +0900</pubDate>
+    </item>
+    <item>
+      <title>[한국경제] ‘오래된 미래’ 뉴로모픽…피지컬AI 타고 산업 현장으로 (2026.12.21.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/015/0005367833?type=series&amp;cid=2003913</link>
+      <description>언론사: 한국경제 / 등록일: 2026.12.21.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005367833?type=series&amp;cid=2003913</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:20 +0900</pubDate>
+    </item>
     <item>
       <title>[경향신문] 거친 바닥 기어서라도…당신을 구하러 갑니다 (2026.12.20.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490138?type=series&amp;cid=2002206</link>
@@ -117,20 +131,6 @@
       <description>언론사: 이데일리 / 등록일: 2026.12.20.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006428076?type=series&amp;cid=1084419</guid>
       <pubDate>Sun, 20 Dec 2026 07:48:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>[조선비즈] ‘중장년층 홀린 고급 러닝화?’… 호카 유통 앞둔 이랜드의 이미지 고심 (2026.12.20.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001212748?type=series&amp;cid=1087841</link>
-      <description>언론사: 조선비즈 / 등록일: 2026.12.20.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001212748?type=series&amp;cid=1087841</guid>
-      <pubDate>Sun, 20 Dec 2026 06:01:37 +0900</pubDate>
-    </item>
-    <item>
-      <title>[주간경향] 이미 도착한 AGI, 따라가지 못하는 인간 (2026.12.20.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/033/0000054185?type=series&amp;cid=2002178</link>
-      <description>언론사: 주간경향 / 등록일: 2026.12.20.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/033/0000054185?type=series&amp;cid=2002178</guid>
-      <pubDate>Sun, 20 Dec 2026 06:01:05 +0900</pubDate>
     </item>
   </channel>
 </rss>
