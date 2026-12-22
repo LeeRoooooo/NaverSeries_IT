@@ -5,7 +5,14 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:52:18 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:02 +0900</lastBuildDate>
+    <item>
+      <title>[연합뉴스] &quot;침팬지는 놀 때만 웃고 앵무새·돌고래는 기쁠 때도 소리 낸다&quot; (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016515325?type=series&amp;cid=1087298</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016515325?type=series&amp;cid=1087298</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:02 +0900</pubDate>
+    </item>
     <item>
       <title>[부산일보] 악의마저 똑똑해지는 시대 (2026.12.22.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/082/0001413022?type=series&amp;cid=2003200</link>
@@ -124,13 +131,6 @@
       <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.22.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005622737?type=series&amp;cid=2003485</guid>
       <pubDate>Tue, 22 Dec 2026 08:40:12 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 상원 이어 하원도 만장일치 가결…트럼프 책상 오른 '엔비디아·대중 칩 규제법' (2026.12.22.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002252923?type=series&amp;cid=2003055</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.22.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002252923?type=series&amp;cid=2003055</guid>
-      <pubDate>Tue, 22 Dec 2026 08:14:15 +0900</pubDate>
     </item>
   </channel>
 </rss>
