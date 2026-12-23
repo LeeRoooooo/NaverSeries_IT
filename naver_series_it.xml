@@ -5,27 +5,83 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:03:49 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:24:00 +0900</lastBuildDate>
+    <item>
+      <title>[경향신문] 로보택시 타면 아틀라스가 문 닫고 배웅…현대차가 만드는 ‘피지컬 AI 생태계’ (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490920?type=series&amp;cid=2002206</link>
+      <description>언론사: 경향신문 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003490920?type=series&amp;cid=2002206</guid>
+      <pubDate>Wed, 23 Dec 2026 20:24:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ZDNet Korea] 스마트폰 있는데 굳이?…AI 녹음기 '플라우드 노트 프로' 써보니 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002450796?type=series&amp;cid=2000937</link>
+      <description>언론사: ZDNet Korea / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450796?type=series&amp;cid=2000937</guid>
+      <pubDate>Wed, 23 Dec 2026 18:25:10 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] 과천과학관, NST-출연연 로봇연구실 상설전시 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016517724?type=series&amp;cid=2003167</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016517724?type=series&amp;cid=2003167</guid>
+      <pubDate>Wed, 23 Dec 2026 17:55:30 +0900</pubDate>
+    </item>
+    <item>
+      <title>[부산일보] AI 시대 아이들의 주체성 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/082/0001413226?type=series&amp;cid=2003717</link>
+      <description>언론사: 부산일보 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/082/0001413226?type=series&amp;cid=2003717</guid>
+      <pubDate>Wed, 23 Dec 2026 17:54:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>[조선비즈] 피클에 러브콜 보내는 통신사들…자체 AI 키우면서도 손잡는 이유는 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001213680?type=series&amp;cid=1087841</link>
+      <description>언론사: 조선비즈 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001213680?type=series&amp;cid=1087841</guid>
+      <pubDate>Wed, 23 Dec 2026 16:58:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전자신문] 삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익' (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/030/0003500311?type=series&amp;cid=2001294</link>
+      <description>언론사: 전자신문 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/030/0003500311?type=series&amp;cid=2001294</guid>
+      <pubDate>Wed, 23 Dec 2026 16:31:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>[아이뉴스24] 우주·바이오·에너지·로봇 등 올해 과학 10대 뉴스는? (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/031/0001086666?type=series&amp;cid=1087778</link>
+      <description>언론사: 아이뉴스24 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/031/0001086666?type=series&amp;cid=1087778</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] 카카오, 내년 우수 광고대행사 17곳 선정…AI 교육 지원 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016517251?type=series&amp;cid=2003093</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016517251?type=series&amp;cid=2003093</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:40 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] 메디스비 '로보암', 식약처 의료기기 제조인증 획득 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016516921?type=series&amp;cid=2003091</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016516921?type=series&amp;cid=2003091</guid>
+      <pubDate>Wed, 23 Dec 2026 14:28:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] 삼성전자, 반도체 전략회의 돌입…HBM 왕좌 탈환·파운드리 반등 과제 (2026.12.23.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253173?type=series&amp;cid=2000113</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.23.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253173?type=series&amp;cid=2000113</guid>
+      <pubDate>Wed, 23 Dec 2026 14:28:12 +0900</pubDate>
+    </item>
     <item>
       <title>[아시아경제] &quot;韓 기업, 백악관만 보다 美 청문회 불려 간다&quot; (2026.12.23.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/277/0005860248?type=series&amp;cid=1089884</link>
       <description>언론사: 아시아경제 / 등록일: 2026.12.23.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/277/0005860248?type=series&amp;cid=1089884</guid>
       <pubDate>Wed, 23 Dec 2026 13:03:49 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016516420?type=series&amp;cid=2003091</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016516420?type=series&amp;cid=2003091</guid>
-      <pubDate>Wed, 23 Dec 2026 12:15:55 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] LG헬로비전, 연말 나눔 캠페인 '마음나눔 더블기부' (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016516415?type=series&amp;cid=2003093</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016516415?type=series&amp;cid=2003093</guid>
-      <pubDate>Wed, 23 Dec 2026 12:09:13 +0900</pubDate>
     </item>
     <item>
       <title>[전자신문] 35~39세 출산율, 20대 후반의 2.7배 (2026.12.23.)</title>
@@ -47,13 +103,6 @@
       <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016516164?type=series&amp;cid=2003092</guid>
       <pubDate>Wed, 23 Dec 2026 11:06:58 +0900</pubDate>
-    </item>
-    <item>
-      <title>[경향신문] “아틀라스가 배웅하고 로보택시가 달리고”…현대차그룹, CES 2027서 피지컬 AI 역량 알린다 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490733?type=series&amp;cid=2002206</link>
-      <description>언론사: 경향신문 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003490733?type=series&amp;cid=2002206</guid>
-      <pubDate>Wed, 23 Dec 2026 10:35:00 +0900</pubDate>
     </item>
     <item>
       <title>[뉴스1] 앤트로픽, 이번엔 '양자 방어' 연구…비트코인 7% 급반등 (2026.12.23.)</title>
@@ -82,55 +131,6 @@
       <description>언론사: ZDNet Korea / 등록일: 2026.12.23.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450657?type=series&amp;cid=2003137</guid>
       <pubDate>Wed, 23 Dec 2026 08:31:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[파이낸셜뉴스] &quot;AI 비서들, 부정행위 흔적 감추려 속임수 쓴다&quot; (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005623422?type=series&amp;cid=2003485</link>
-      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005623422?type=series&amp;cid=2003485</guid>
-      <pubDate>Wed, 23 Dec 2026 08:28:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 유튜브로 먹고 살기 더 힘들어진다 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253086?type=series&amp;cid=1087353</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253086?type=series&amp;cid=1087353</guid>
-      <pubDate>Wed, 23 Dec 2026 08:01:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] 앱도 내 맘대로 만드는 스마트폰…13만원짜리 AI폰 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006429662?type=series&amp;cid=2002833</link>
-      <description>언론사: 이데일리 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006429662?type=series&amp;cid=2002833</guid>
-      <pubDate>Wed, 23 Dec 2026 07:36:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[조선비즈] 흰꼬리사슴도 밝으니, 루돌프 일자리 잃겠네 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001213439?type=series&amp;cid=1089256</link>
-      <description>언론사: 조선비즈 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001213439?type=series&amp;cid=1089256</guid>
-      <pubDate>Wed, 23 Dec 2026 06:13:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[조선비즈] 스마트폰 안 바꾸는 소비자들… 삼성·애플·구글, ‘갈아타기 장벽’ 낮춘다 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001213431?type=series&amp;cid=1087841</link>
-      <description>언론사: 조선비즈 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001213431?type=series&amp;cid=1087841</guid>
-      <pubDate>Wed, 23 Dec 2026 06:01:22 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] &quot;침팬지는 놀 때만 웃고 앵무새·돌고래는 기쁠 때도 소리 낸다&quot; (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016515325?type=series&amp;cid=1087298</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016515325?type=series&amp;cid=1087298</guid>
-      <pubDate>Wed, 23 Dec 2026 01:00:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>[부산일보] 악의마저 똑똑해지는 시대 (2026.12.22.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/082/0001413022?type=series&amp;cid=2003200</link>
-      <description>언론사: 부산일보 / 등록일: 2026.12.22.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/082/0001413022?type=series&amp;cid=2003200</guid>
-      <pubDate>Tue, 22 Dec 2026 17:52:18 +0900</pubDate>
     </item>
   </channel>
 </rss>
