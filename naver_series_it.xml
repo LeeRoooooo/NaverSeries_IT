@@ -5,7 +5,21 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:24:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:01 +0900</lastBuildDate>
+    <item>
+      <title>[연합뉴스] &quot;AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼&quot; (2026.12.24.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016518113?type=series&amp;cid=1087298</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.24.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016518113?type=series&amp;cid=1087298</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:01 +0900</pubDate>
+    </item>
+    <item>
+      <title>[세계일보] 지역 재난의 ‘마지막 1m’를 보자 (2026.12.24.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/022/0004185497?type=series&amp;cid=1045905</link>
+      <description>언론사: 세계일보 / 등록일: 2026.12.24.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/022/0004185497?type=series&amp;cid=1045905</guid>
+      <pubDate>Thu, 24 Dec 2026 00:01:11 +0900</pubDate>
+    </item>
     <item>
       <title>[경향신문] 로보택시 타면 아틀라스가 문 닫고 배웅…현대차가 만드는 ‘피지컬 AI 생태계’ (2026.12.23.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/032/0003490920?type=series&amp;cid=2002206</link>
@@ -117,20 +131,6 @@
       <description>언론사: ZDNet Korea / 등록일: 2026.12.23.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450664?type=series&amp;cid=2003612</guid>
       <pubDate>Wed, 23 Dec 2026 09:01:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[파이낸셜뉴스] 65% 폭락했는데...&quot;4분의1 토막 날 수도&quot; 우려 커지는 비트코인 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005623445?type=series&amp;cid=1087797</link>
-      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005623445?type=series&amp;cid=1087797</guid>
-      <pubDate>Wed, 23 Dec 2026 08:54:17 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 지식의 희소성이 사라진 시대, 학습의 가치는 어디에 있는가 (2026.12.23.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002450657?type=series&amp;cid=2003137</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.23.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450657?type=series&amp;cid=2003137</guid>
-      <pubDate>Wed, 23 Dec 2026 08:31:10 +0900</pubDate>
     </item>
   </channel>
 </rss>
