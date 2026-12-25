@@ -5,7 +5,28 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:21 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:57:14 +0900</lastBuildDate>
+    <item>
+      <title>[조선비즈] 아폴로 8호가 포착한 中 핵실험, 58년 만에 AI가 찾았다 (2026.12.25.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001214026?type=series&amp;cid=1089256</link>
+      <description>언론사: 조선비즈 / 등록일: 2026.12.25.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001214026?type=series&amp;cid=1089256</guid>
+      <pubDate>Fri, 25 Dec 2026 13:57:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>[아시아경제] (228)에이아이비즈, '더치보이'로 반도체 불량 탐지 척척 (2026.12.25.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/277/0005860994?type=series&amp;cid=2000451</link>
+      <description>언론사: 아시아경제 / 등록일: 2026.12.25.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/277/0005860994?type=series&amp;cid=2000451</guid>
+      <pubDate>Fri, 25 Dec 2026 09:32:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>[한국경제] 中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 (2026.12.25.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/015/0005369703?type=series&amp;cid=2003107</link>
+      <description>언론사: 한국경제 / 등록일: 2026.12.25.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005369703?type=series&amp;cid=2003107</guid>
+      <pubDate>Fri, 25 Dec 2026 09:01:21 +0900</pubDate>
+    </item>
     <item>
       <title>[서울경제] 약장 재고 확인하고 의약품 주문까지… 약국에 휴머노이드 뜬 사연 (2026.12.25.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/011/0004696520?type=series&amp;cid=2003691</link>
@@ -110,27 +131,6 @@
       <description>언론사: 한국경제 / 등록일: 2026.12.24.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005369425?type=series&amp;cid=2003909</guid>
       <pubDate>Thu, 24 Dec 2026 14:04:24 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 네이버 부스트캠프 종료, 배민은 개편…AI시대 개발자 교육 어디로? (2026.12.24.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253274?type=series&amp;cid=1087353</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.24.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253274?type=series&amp;cid=1087353</guid>
-      <pubDate>Thu, 24 Dec 2026 11:20:09 +0900</pubDate>
-    </item>
-    <item>
-      <title>[뉴스1] 비트코인 4.6만달러…&quot;양자 위협 해소·연준 피벗시 반등&quot; (2026.12.24.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/421/0009363330?type=series&amp;cid=2000729</link>
-      <description>언론사: 뉴스1 / 등록일: 2026.12.24.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/421/0009363330?type=series&amp;cid=2000729</guid>
-      <pubDate>Thu, 24 Dec 2026 10:19:23 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 정부 GPU 새해 2월 말 배분…활용 효율도 높인다 (2026.12.24.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002450846?type=series&amp;cid=2003612</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.24.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002450846?type=series&amp;cid=2003612</guid>
-      <pubDate>Thu, 24 Dec 2026 10:13:08 +0900</pubDate>
     </item>
   </channel>
 </rss>
