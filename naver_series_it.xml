@@ -5,13 +5,76 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:04:19 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:01:07 +0900</lastBuildDate>
     <item>
-      <title>[디지털데일리] 美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체] (2026.12.27.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253388?type=series&amp;cid=2000113</link>
+      <title>[디지털데일리] [DD 주간브리핑] 제주항공 참사 2주기 맞아 유가족 기억식… AIDC 특별법 하위법령 의견수렴도 30일 마감 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253414?type=series&amp;cid=1088461</link>
       <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253388?type=series&amp;cid=2000113</guid>
-      <pubDate>Sun, 27 Dec 2026 10:04:19 +0900</pubDate>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253414?type=series&amp;cid=1088461</guid>
+      <pubDate>Sun, 27 Dec 2026 17:01:07 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] 인간이 알아듣지 못하는 AI들의 대화 ‘뉴럴리즈’ (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253413?type=series&amp;cid=1089194</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253413?type=series&amp;cid=1089194</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[비즈워치] 로봇도 자신의 '실수'를 알아차리기 시작했다 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/648/0000053819?type=series&amp;cid=2000034</link>
+      <description>언론사: 비즈워치 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/648/0000053819?type=series&amp;cid=2000034</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ZDNet Korea] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002451014?type=series&amp;cid=2000541</link>
+      <description>언론사: ZDNet Korea / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002451014?type=series&amp;cid=2000541</guid>
+      <pubDate>Sun, 27 Dec 2026 12:26:15 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 [위클리배터리] (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253400?type=series&amp;cid=1089789</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253400?type=series&amp;cid=1089789</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] 일흔에도 가슴은 뛴다…'나빌레라' vs '그대를 사랑합니다' (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253398?type=series&amp;cid=1089782</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253398?type=series&amp;cid=1089782</guid>
+      <pubDate>Sun, 27 Dec 2026 11:03:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>[디지털데일리] SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253394?type=series&amp;cid=2000113</link>
+      <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253394?type=series&amp;cid=2000113</guid>
+      <pubDate>Sun, 27 Dec 2026 11:03:09 +0900</pubDate>
+    </item>
+    <item>
+      <title>[비즈워치] 약속도 비서끼리 잡는다…AI가 AI를 만나면 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/648/0000053815?type=series&amp;cid=2003484</link>
+      <description>언론사: 비즈워치 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/648/0000053815?type=series&amp;cid=2003484</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>[연합뉴스] LG헬로비전 '2027년을 시작하는 CEO 생생토크' (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016521540?type=series&amp;cid=2003093</link>
+      <description>언론사: 연합뉴스 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016521540?type=series&amp;cid=2003093</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:06 +0900</pubDate>
+    </item>
+    <item>
+      <title>[아시아경제] &quot;인간보다 너무 똑똑한 AI 안돼&quot; 안전장치 강화한 앤스로픽 (2026.12.27.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/277/0005861164?type=series&amp;cid=2001220</link>
+      <description>언론사: 아시아경제 / 등록일: 2026.12.27.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/277/0005861164?type=series&amp;cid=2001220</guid>
+      <pubDate>Sun, 27 Dec 2026 10:18:12 +0900</pubDate>
     </item>
     <item>
       <title>[디지털데일리] 버블티 단골과 토스트 알바생이 쏘아 올린 공…외식업계 ‘뜻밖의 특수’ (2026.12.27.)</title>
@@ -42,13 +105,6 @@
       <pubDate>Sun, 27 Dec 2026 09:29:10 +0900</pubDate>
     </item>
     <item>
-      <title>[디지털데일리] 같은 금융 전산인데…증권사 차세대만 유독 진땀(?) 빼는 이유 (2026.12.27.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253386?type=series&amp;cid=1089194</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.27.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253386?type=series&amp;cid=1089194</guid>
-      <pubDate>Sun, 27 Dec 2026 09:10:13 +0900</pubDate>
-    </item>
-    <item>
       <title>[동아사이언스] 알루미늄 폐기물 '붉은 진흙'서 희토류 70% 이상 회수 (2026.12.27.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/584/0000040745?type=series&amp;cid=1077377</link>
       <description>언론사: 동아사이언스 / 등록일: 2026.12.27.</description>
@@ -56,7 +112,7 @@
       <pubDate>Sun, 27 Dec 2026 08:01:06 +0900</pubDate>
     </item>
     <item>
-      <title>[경향신문] 챗GPT·제미나이로 무장한 북한 해커들···피해자의 얼굴 훔치고 인맥까지 분석 (2026.12.27.)</title>
+      <title>[경향신문] 피해자 얼굴 훔치고 인맥까지 분석···챗GPT·제미나이로 무장한 북한 해커들 (2026.12.27.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/032/0003491392?type=series&amp;cid=2002206</link>
       <description>언론사: 경향신문 / 등록일: 2026.12.27.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/032/0003491392?type=series&amp;cid=2002206</guid>
@@ -75,62 +131,6 @@
       <description>언론사: 주간경향 / 등록일: 2026.12.27.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/033/0000054367?type=series&amp;cid=2002178</guid>
       <pubDate>Sun, 27 Dec 2026 06:01:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] AI비서의 '가성비 두뇌' 오픈모델…&quot;양날의 검 되나&quot; (2026.12.27.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016521217?type=series&amp;cid=2003824</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.27.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016521217?type=series&amp;cid=2003824</guid>
-      <pubDate>Sun, 27 Dec 2026 06:00:01 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] AI 비서, 하나일 필요 없다…카카오 '하츠'와 '모두의 AI' [김현아의 IT세상읽기] (2026.12.27.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006431089?type=series&amp;cid=1084419</link>
-      <description>언론사: 이데일리 / 등록일: 2026.12.27.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006431089?type=series&amp;cid=1084419</guid>
-      <pubDate>Sun, 27 Dec 2026 05:06:11 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] 도대체 'RSI'가 뭐길래…스스로 진화하는 AI에 우려 증폭 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016520787?type=series&amp;cid=2003345</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016520787?type=series&amp;cid=2003345</guid>
-      <pubDate>Sat, 26 Dec 2026 09:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 빛의 3원색에 청록색까지…한·중, 차세대 RGB TV 놓고 격돌 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253363?type=series&amp;cid=2000612</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253363?type=series&amp;cid=2000612</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:12 +0900</pubDate>
-    </item>
-    <item>
-      <title>[뉴시스] 피클에 빠진 4050…AI 비서 판도까지 흔들까 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/003/0014407177?type=series&amp;cid=1089681</link>
-      <description>언론사: 뉴시스 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/003/0014407177?type=series&amp;cid=1089681</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[아이뉴스24] 크리스마스 주말 뭐 볼까⋯'해리포터 드라마'부터 '크로스2'까지 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/031/0001087180?type=series&amp;cid=1087780</link>
-      <description>언론사: 아이뉴스24 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/031/0001087180?type=series&amp;cid=1087780</guid>
-      <pubDate>Sat, 26 Dec 2026 08:57:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] &quot;헤이 제미나이&quot; 한마디에 중국인과 대화 술술…삼성·구글·젠몬 AI 글래스 써보니 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006430982?type=series&amp;cid=2002286</link>
-      <description>언론사: 이데일리 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006430982?type=series&amp;cid=2002286</guid>
-      <pubDate>Sat, 26 Dec 2026 08:04:15 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] 바닷속 스파이 정체, 알고보니 '겨울 제철' 참조기 (2026.12.26.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016520728?type=series&amp;cid=2000995</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.26.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016520728?type=series&amp;cid=2000995</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:19 +0900</pubDate>
     </item>
   </channel>
 </rss>
