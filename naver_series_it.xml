@@ -5,7 +5,56 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:02 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:49:38 +0900</lastBuildDate>
+    <item>
+      <title>[머니투데이] &quot;갤럭시 닮았네&quot; 아이폰18 모형 유출…카메라 섬 사라져 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/008/0005461755?type=series&amp;cid=2001161</link>
+      <description>언론사: 머니투데이 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/008/0005461755?type=series&amp;cid=2001161</guid>
+      <pubDate>Wed, 30 Dec 2026 08:49:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>[ZDNet Korea] 일 잘하는 사람들인데, 왜 팀은 성과를 못 낼까 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002451335?type=series&amp;cid=2003137</link>
+      <description>언론사: ZDNet Korea / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002451335?type=series&amp;cid=2003137</guid>
+      <pubDate>Wed, 30 Dec 2026 08:30:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>[조선비즈] ‘별이 빛나는 밤’의 천문학, 밀레가 한 수 위 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001214758?type=series&amp;cid=1089256</link>
+      <description>언론사: 조선비즈 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001214758?type=series&amp;cid=1089256</guid>
+      <pubDate>Wed, 30 Dec 2026 08:08:20 +0900</pubDate>
+    </item>
+    <item>
+      <title>[파이낸셜뉴스] 구글도 해킹에 당했다... 차세대 AI모델 코드 유출 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005626377?type=series&amp;cid=2003485</link>
+      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005626377?type=series&amp;cid=2003485</guid>
+      <pubDate>Wed, 30 Dec 2026 08:04:19 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이데일리] &quot;인터넷 끊겨도 물어보세요&quot;…제미나이 새 기능 준비 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006432539?type=series&amp;cid=2002833</link>
+      <description>언론사: 이데일리 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006432539?type=series&amp;cid=2002833</guid>
+      <pubDate>Wed, 30 Dec 2026 07:29:09 +0900</pubDate>
+    </item>
+    <item>
+      <title>[한국일보] 올해의 발명품으로 뽑힌 생리대 개발한 김효이 이너웍스 대표 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/469/0000974404?type=series&amp;cid=1088037</link>
+      <description>언론사: 한국일보 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/469/0000974404?type=series&amp;cid=1088037</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:16 +0900</pubDate>
+    </item>
+    <item>
+      <title>[서울경제] 카카오게임즈 ‘오딘Q’, 한국·대만·일본 동시 사전예약 (2026.12.30.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/011/0004697781?type=series&amp;cid=2002834</link>
+      <description>언론사: 서울경제 / 등록일: 2026.12.30.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/011/0004697781?type=series&amp;cid=2002834</guid>
+      <pubDate>Wed, 30 Dec 2026 05:01:20 +0900</pubDate>
+    </item>
     <item>
       <title>[연합뉴스] &quot;기후변화·도시 성장 겹치면 2100년 극한기후 3중 위협 직면&quot; (2026.12.30.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/001/0016526673?type=series&amp;cid=1087298</link>
@@ -82,55 +131,6 @@
       <description>언론사: 아이뉴스24 / 등록일: 2026.12.29.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/031/0001087767?type=series&amp;cid=2002567</guid>
       <pubDate>Tue, 29 Dec 2026 11:29:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[파이낸셜뉴스] 바람 잘 날 없는 비트코인…'쿠바 공습'에 5만달러선 밑으로 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005625881?type=series&amp;cid=1087797</link>
-      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005625881?type=series&amp;cid=1087797</guid>
-      <pubDate>Tue, 29 Dec 2026 11:04:20 +0900</pubDate>
-    </item>
-    <item>
-      <title>[뉴스1] 비트코인, FOMC 의사록 공개 앞두고 연말 박스권…6600만원대 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/421/0009369598?type=series&amp;cid=2000729</link>
-      <description>언론사: 뉴스1 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/421/0009369598?type=series&amp;cid=2000729</guid>
-      <pubDate>Tue, 29 Dec 2026 10:21:48 +0900</pubDate>
-    </item>
-    <item>
-      <title>[연합뉴스] LGU+, 대한민국브랜드대상서 산업부 장관상 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016524856?type=series&amp;cid=2003093</link>
-      <description>언론사: 연합뉴스 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016524856?type=series&amp;cid=2003093</guid>
-      <pubDate>Tue, 29 Dec 2026 09:54:23 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 삼성디스플레이, '에브리사이트'와 AR 글라스 동맹… RGB 올레도스 통합 솔루션 개발 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253579?type=series&amp;cid=2000118</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253579?type=series&amp;cid=2000118</guid>
-      <pubDate>Tue, 29 Dec 2026 09:39:16 +0900</pubDate>
-    </item>
-    <item>
-      <title>[파이낸셜뉴스] AWS, 오픈AI 손잡고 AI비서 '관리서비스' 내놨다 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/014/0005625760?type=series&amp;cid=2003485</link>
-      <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005625760?type=series&amp;cid=2003485</guid>
-      <pubDate>Tue, 29 Dec 2026 08:32:15 +0900</pubDate>
-    </item>
-    <item>
-      <title>[머니투데이] 삼성, 애플·소니에 도전장…갤럭시 첫 헤드폰 등 3종 유출 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/008/0005461202?type=series&amp;cid=2001161</link>
-      <description>언론사: 머니투데이 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/008/0005461202?type=series&amp;cid=2001161</guid>
-      <pubDate>Tue, 29 Dec 2026 08:27:13 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] 한때 품절 대란이었는데…갤럭시 링, 이젠 살 수 없다 (2026.12.29.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006431975?type=series&amp;cid=2002833</link>
-      <description>언론사: 이데일리 / 등록일: 2026.12.29.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006431975?type=series&amp;cid=2002833</guid>
-      <pubDate>Tue, 29 Dec 2026 07:02:11 +0900</pubDate>
     </item>
   </channel>
 </rss>
