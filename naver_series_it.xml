@@ -5,7 +5,21 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:20:14 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:00:02 +0900</lastBuildDate>
+    <item>
+      <title>[연합뉴스] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을 낼까 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/001/0016530794?type=series&amp;cid=1087298</link>
+      <description>언론사: 연합뉴스 / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/001/0016530794?type=series&amp;cid=1087298</guid>
+      <pubDate>Fri, 01 Jan 2027 01:00:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[농민신문] 순하고 귀여운데 똑똑하기까지?…사람 얼굴도 알아보는 ‘양’ (2026.12.31.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/662/0000111770?type=series&amp;cid=2003617</link>
+      <description>언론사: 농민신문 / 등록일: 2026.12.31.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/662/0000111770?type=series&amp;cid=2003617</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:13 +0900</pubDate>
+    </item>
     <item>
       <title>[디지털데일리] 수수료 5%p 깎아주는 구글의 셈법…생태계 영향력 더 커지나 (2026.12.31.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253922?type=series&amp;cid=1087353</link>
@@ -117,20 +131,6 @@
       <description>언론사: 디지털데일리 / 등록일: 2026.12.31.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253837?type=series&amp;cid=1087283</guid>
       <pubDate>Thu, 31 Dec 2026 06:01:07 +0900</pubDate>
-    </item>
-    <item>
-      <title>[농민신문] 물 몇 모금 마시면 갈증 풀리는 이유…‘목구멍’이 포인트 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/662/0000111710?type=series&amp;cid=2003615</link>
-      <description>언론사: 농민신문 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/662/0000111710?type=series&amp;cid=2003615</guid>
-      <pubDate>Thu, 31 Dec 2026 05:11:10 +0900</pubDate>
-    </item>
-    <item>
-      <title>[서울경제] 카카오게임즈 ‘우마무스메’, GS25와 첫 국내 단독 대형 협업 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/011/0004698233?type=series&amp;cid=2002834</link>
-      <description>언론사: 서울경제 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/011/0004698233?type=series&amp;cid=2002834</guid>
-      <pubDate>Thu, 31 Dec 2026 05:01:12 +0900</pubDate>
     </item>
   </channel>
 </rss>
