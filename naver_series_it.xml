@@ -5,7 +5,35 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:01:12 +0900</lastBuildDate>
+    <item>
+      <title>[한국경제] &quot;30만·40만원 외쳤는데&quot;…삼전 개미들 새해엔 웃을까 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/015/0005372134?type=series&amp;cid=2003107</link>
+      <description>언론사: 한국경제 / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/015/0005372134?type=series&amp;cid=2003107</guid>
+      <pubDate>Fri, 01 Jan 2027 09:01:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>[아시아경제] 해킹 막으려 만든 AI가 해커 손에…제미나이 해킹으로 벌어진 일 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/277/0005863260?type=series&amp;cid=2001220</link>
+      <description>언론사: 아시아경제 / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/277/0005863260?type=series&amp;cid=2001220</guid>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[아시아경제] AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/277/0005863256?type=series&amp;cid=2001402</link>
+      <description>언론사: 아시아경제 / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/277/0005863256?type=series&amp;cid=2001402</guid>
+      <pubDate>Fri, 01 Jan 2027 07:05:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[조선비즈] 새해 결심은 작심삼일? 60%는 1년까지 지킨다 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/366/0001215210?type=series&amp;cid=1089256</link>
+      <description>언론사: 조선비즈 / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/366/0001215210?type=series&amp;cid=1089256</guid>
+      <pubDate>Fri, 01 Jan 2027 06:01:28 +0900</pubDate>
+    </item>
     <item>
       <title>[연합뉴스] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을 낼까 (2027.01.01.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/001/0016530794?type=series&amp;cid=1087298</link>
@@ -103,34 +131,6 @@
       <description>언론사: 파이낸셜뉴스 / 등록일: 2026.12.31.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/014/0005627036?type=series&amp;cid=2003485</guid>
       <pubDate>Thu, 31 Dec 2026 09:06:14 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 구글, 2027년 TPU 생산량 엔비디아 수준 근접 전망…단일 칩 연산력 '비등' (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253840?type=series&amp;cid=2003055</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253840?type=series&amp;cid=2003055</guid>
-      <pubDate>Thu, 31 Dec 2026 08:57:08 +0900</pubDate>
-    </item>
-    <item>
-      <title>[ZDNet Korea] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002451475?type=series&amp;cid=2003612</link>
-      <description>언론사: ZDNet Korea / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002451475?type=series&amp;cid=2003612</guid>
-      <pubDate>Thu, 31 Dec 2026 08:44:14 +0900</pubDate>
-    </item>
-    <item>
-      <title>[이데일리] 삼성, 폴더블폰 '카툭튀' 줄이나…초슬림 카메라 포착 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/018/0006433107?type=series&amp;cid=2002833</link>
-      <description>언론사: 이데일리 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/018/0006433107?type=series&amp;cid=2002833</guid>
-      <pubDate>Thu, 31 Dec 2026 07:45:09 +0900</pubDate>
-    </item>
-    <item>
-      <title>[디지털데일리] 기컴 A7 성능 따져보니…8코어·16스레드로 사무·콘텐츠 가공 대응 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/138/0002253837?type=series&amp;cid=1087283</link>
-      <description>언론사: 디지털데일리 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/138/0002253837?type=series&amp;cid=1087283</guid>
-      <pubDate>Thu, 31 Dec 2026 06:01:07 +0900</pubDate>
     </item>
   </channel>
 </rss>
