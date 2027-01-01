@@ -5,7 +5,14 @@
     <link>https://news.naver.com/opinion/series?whole=Y&amp;sid=IT&amp;order=update</link>
     <description>네이버 뉴스 연재(IT/과학) 최신 업데이트 RSS 피드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:52:23 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:37:10 +0900</lastBuildDate>
+    <item>
+      <title>[ZDNet Korea] [기자수첩] 사이버 팬데믹 시대...누가 KISA 원장이 되나 (2027.01.01.)</title>
+      <link>https://n.news.naver.com/mnews/hotissue/article/092/0002451590?type=series&amp;cid=2000066</link>
+      <description>언론사: ZDNet Korea / 등록일: 2027.01.01.</description>
+      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/092/0002451590?type=series&amp;cid=2000066</guid>
+      <pubDate>Fri, 01 Jan 2027 19:37:10 +0900</pubDate>
+    </item>
     <item>
       <title>[서울신문] 중국의 엔비디아? 무어 스레드 신형 그래픽 카드 ‘MTT S180’ 공개 (2027.01.01.)</title>
       <link>https://n.news.naver.com/mnews/hotissue/article/081/0003714201?type=series&amp;cid=1057683</link>
@@ -124,13 +131,6 @@
       <description>언론사: 한경비즈니스 / 등록일: 2026.12.31.</description>
       <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/050/0000115159?type=series&amp;cid=1089843</guid>
       <pubDate>Thu, 31 Dec 2026 10:41:11 +0900</pubDate>
-    </item>
-    <item>
-      <title>[뉴스1] 비트코인 양자내성 업그레이드, 개발자 이견 좁혀져…6%대 반등 (2026.12.31.)</title>
-      <link>https://n.news.naver.com/mnews/hotissue/article/421/0009374297?type=series&amp;cid=2000729</link>
-      <description>언론사: 뉴스1 / 등록일: 2026.12.31.</description>
-      <guid isPermaLink="true">https://n.news.naver.com/mnews/hotissue/article/421/0009374297?type=series&amp;cid=2000729</guid>
-      <pubDate>Thu, 31 Dec 2026 10:24:02 +0900</pubDate>
     </item>
   </channel>
 </rss>
